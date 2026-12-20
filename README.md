@@ -29,7 +29,7 @@ TBA
 </table>
   <div align="center">
   
-  <img src="https://files.catbox.moe/36pww7.png" width="120"> <img src="https://files.catbox.moe/mrzves.png" width="120"> <img src="https://files.catbox.moe/f6gipc.png" width="120">
+  [<img src="https://files.catbox.moe/36pww7.png" width="120">]() [<img src="https://files.catbox.moe/mrzves.png" width="120">]() [<img src="https://files.catbox.moe/f6gipc.png" width="120">]()
   
   </div>
 

@@ -6,7 +6,7 @@
 <table>
   <tr>
      <td rowspan="3" align="center"> 
-    <img src="https://files.catbox.moe/d4c1xg.png" width="150">    
+    <img src="https://files.catbox.moe/d4c1xg.png" width="135">    
        <br> 
     </td>
     

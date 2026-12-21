@@ -43,13 +43,13 @@ MURDER DRONES FANDOM,
     </td>
   </tr>
 </table>
-  <div align="center">
+  <div align="Center">
   
-  [<img src="https://files.catbox.moe/36pww7.png" width="120">](https://pronouns.cc/@SuicidalAngel) ㅤ [<img src="https://files.catbox.moe/mrzves.png" width="120">](https://fallensharky.straw.page) ㅤ [<img src="https://files.catbox.moe/f6gipc.png" width="120">]()
+  [<img src="https://files.catbox.moe/36pww7.png" width="120">](https://pronouns.cc/@SuicidalAngel)ㅤ[<img src="https://files.catbox.moe/mrzves.png" width="120">](https://fallensharky.straw.page)ㅤ[<img src="https://files.catbox.moe/f6gipc.png" width="120">](https://github.com/Metadow)ㅤ
   
   </div>
 
   
   <div align="center">
     
-[PRONOUNS CC](https://pronouns.cc/@SuicidalAngel)ㅤ ㅤ [STRAWPAGE](https://fallensharky.straw.page)ㅤ ㅤ [PLACEHOLDER]()
+[PRONOUNS CC](https://pronouns.cc/@SuicidalAngel)ㅤㅤㅤ[STRAWPAGE](https://fallensharky.straw.page)ㅤㅤㅤ[CREDIT](https://github.com/Metadow)ㅤㅤㅤ

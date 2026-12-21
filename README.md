@@ -11,17 +11,33 @@
     </td>
     
   <td rowspan="1" align="Left">
- 　　TBA 　　
+ 　　ASK FOR NAME 　　
+            <br>
+ 　　HE HIM 15Y
     </td>
     
   <td>
       <details>
         <summary> 　　BYI </summary>
-        TBA
+        INTERACT WITH CARE
+<br>
+        PASSIVE AGRESSIVE
+<br>
+        DEFENSIVE OVER MY INTERESTS
+<br>
+        MEMORY ISSUES
       </details>
       <details>
-        <summary> 　　PLACEHOLDER</summary>
-TBA
+        <summary> 　　DNI</summary>
+MURDER DRONES FANDOM,
+        <br>
+        RADQUEERS, ENDOSYSTEMS,
+        <br>
+        -13, T.R.A.S.H,
+        <br>
+        PRO-C, NEU-PARA,
+        <br>
+        ANTI RECOVERY
         <br>
       </details>
     </td>

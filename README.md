@@ -1,4 +1,4 @@
-<img src="https://files.catbox.moe/ov1kun.png" align="left" width="180">
+<img src="https://files.catbox.moe/ov1kun.png" align="left" width="190">
 <div align="center">
 
   ![](https://komarev.com/ghpvc/?username=fallensharky&color=4a4a4a&style=flat&label=　+　+　+This+would+be+the+perfect+time+for+a+commercial!+　+　+　)
@@ -50,6 +50,6 @@ MURDER DRONES FANDOM,
   </div>
 
   
-  <div align="right">
+  <div align="center">
     
-[PRONOUNS CC](https://pronouns.cc/@SuicidalAngel)ㅤㅤㅤ[STRAWPAGE](https://fallensharky.straw.page)ㅤㅤㅤ[CREDIT](https://github.com/Metadow)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+[PRONOUNS CC](https://pronouns.cc/@SuicidalAngel)ㅤㅤㅤ[STRAWPAGE](https://fallensharky.straw.page)ㅤㅤㅤ[CREDIT](https://github.com/Metadow)ㅤㅤㅤ
